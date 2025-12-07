@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schedule>
+	<global>
+		<even_week>false</even_week>
+		<group_name>P3132</group_name>
+		<my_isu>510771</my_isu>
+		<my_variant>63</my_variant>
+		<my_name>Балкуев Давид</my_name>
+	</global>
+	<Wednesday.class_1>
+		<date>Wednesday, 26 Nov 2025 UTC +03:00</date>
+		<title>Программирование</title>
+		<class_format>Очный</class_format>
+		<type_title>Лекция</type_title>
+		<campus_address>ул.Ломоносова, д.9, лит. М</campus_address>
+		<from_time>13:30</from_time>
+		<to_time>15:00</to_time>
+		<auditory_name>Актовый зал</auditory_name>
+		<teacher_name>Гаврилов Антон Валерьевич</teacher_name>
+	</Wednesday.class_1>
+	<Wednesday.class_2>
+		<date>Wednesday, 26 Nov 2025 UTC +03:00</date>
+		<title>English C1 / Английский язык C1</title>
+		<class_format>Очный</class_format>
+		<type_title>Практика</type_title>
+		<campus_address>ул.Ломоносова, д.9, лит. Е</campus_address>
+		<from_time>15:30</from_time>
+		<to_time>17:00</to_time>
+		<auditory_name>ауд.3213</auditory_name>
+		<teacher_name>Власова Ассоль Александровна</teacher_name>
+	</Wednesday.class_2>
+	<Wednesday.class_3>
+		<date>Wednesday, 26 Nov 2025 UTC +03:00</date>
+		<title>English C1 / Английский язык C1</title>
+		<class_format>Очный</class_format>
+		<type_title>Практика</type_title>
+		<campus_address>ул.Ломоносова, д.9, лит. Е</campus_address>
+		<from_time>17:10</from_time>
+		<to_time>18:40</to_time>
+		<auditory_name>ауд.3213</auditory_name>
+		<teacher_name>Власова Ассоль Александровна</teacher_name>
+	</Wednesday.class_3>
+	<Saturday.class_1>
+		<date>Saturday, 29 Nov 2025 UTC +03:00</date>
+		<title>Россия в истории современных международных отношений</title>
+		<class_format>Дистанционный</class_format>
+		<type_title>Лекция</type_title>
+		<from_time>18:50</from_time>
+		<to_time>20:20</to_time>
+		<teacher_name>Богомазов Николай Иванович</teacher_name>
+	</Saturday.class_1>
+	<Saturday.class_2>
+		<date>Saturday, 29 Nov 2025 UTC +03:00</date>
+		<title>Россия в истории современных международных отношений</title>
+		<class_format>Дистанционный</class_format>
+		<type_title>Практика</type_title>
+		<from_time>20:30</from_time>
+		<to_time>22:00</to_time>
+		<teacher_name>Кутлубаева Дария Нуровна</teacher_name>
+	</Saturday.class_2>
+</schedule>
